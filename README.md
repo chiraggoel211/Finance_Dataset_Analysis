@@ -45,7 +45,7 @@ This dashboard provides an overview of users' financial activities, investment p
 
 ### Dashboard Preview
 
-
+https://github.com/chiraggoel211/Finance_Dataset_Analysis/blob/main/finance_Project_dashboard.jpeg
 
 ### Dashboard 2: Financial Analysis Dashboard
 
@@ -53,7 +53,7 @@ The second dashboard provides an additional visual perspective on personal finan
 
 ### Dashboard Preview
 
-
+https://github.com/chiraggoel211/Finance_Dataset_Analysis/blob/main/Relative_another_dashboard.png
 
 ## SQL Concepts Applied
 
